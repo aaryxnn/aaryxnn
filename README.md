@@ -12,7 +12,7 @@ I'm a Computer Engineering student at UMass Amherst, building mobile apps and AI
 | [Spirit](https://github.com/aaryxnn/Spirit) | An early desktop project for taekwondo academy student records and equipment billing | Python, Tkinter, MySQL |
 | [LLM Inference Lab](https://github.com/aaryxnn/llm-inference-lab) | Built an LLM benchmarking dashboard, achieving 3.38× throughput with batching and 35% lower generation latency with KV caching in recorded GPU experiments | Python, PyTorch, CUDA, Hugging Face Transformers, JavaScript |
 | [Swap](https://github.com/aaryxnn/swap) | A mobile clothing marketplace built with Expo, React Native, TypeScript, and Expo Router.| Expo, React Native, TypeScript, and Expo Router |
-| [Bank Forecaster](https://github.com/aaryxnn/bank-forecaster) | Forecasting quarterly revenue and expenses for 10 large US banks. So far: an FDIC and Federal Reserve data pipeline, expanding-window backtests that guard against data leakage, and a seasonal naive baseline | Python, PostgreSQL, SQLAlchemy, pandas, Docker, GitHub Actions |
+| [Bank Forecaster](https://github.com/aaryxnn/bank-forecaster) | Forecasting quarterly revenue and expenses for 10 large US banks. Compared ARIMA, regime-switching and gradient boosting models with simple benchmarks in expanding-window backtests that guard against data leakage | Python, PostgreSQL, pandas, statsmodels, scikit-learn, SHAP, Docker, GitHub Actions |
 
 ## A little more about me
 
